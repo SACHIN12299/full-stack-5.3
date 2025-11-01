@@ -1,0 +1,32 @@
+use ecommerceDB
+db.products.insertMany([
+  {
+    name: "T-Shirt",
+    price: 499,
+    category: "Clothing",
+    variants: [
+      { color: "Red", size: "M", stock: 50 },
+      { color: "Blue", size: "L", stock: 30 },
+      { color: "Black", size: "S", stock: 20 }
+    ]
+  },
+  {
+    name: "Sneakers",
+    price: 1999,
+    category: "Footwear",
+    variants: [
+      { color: "White", size: 9, stock: 15 },
+      { color: "Black", size: 8, stock: 10 }
+    ]
+  },
+  {
+    name: "Backpack",
+    price: 899,
+    category: "Accessories",
+    variants: [
+      { color: "Grey", size: "Standard", stock: 25 },
+      { color: "Blue", size: "Standard", stock: 40 }
+    ]
+  }
+]);
+db.products.find().pretty();
